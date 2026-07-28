@@ -85,13 +85,8 @@ const amlacherhof: CampsiteConfig = {
       },
       {
         title: "Apartments & Zimmer",
-        text: "Lieber feste Wände? Neu errichtete Apartments und Zimmer im Haupthaus stehen ebenfalls bereit.",
+        text: "Lieber feste Wände? Neu errichtete Apartments und Zimmer im Amlacher Hof stehen ebenfalls bereit.",
         image: { src: `${IMG}/accommodation-94de3095bd.webp`, alt: "Wohnküche eines Apartments am Amlacher Hof" },
-      },
-      {
-        title: "Fahrradverleih & Bike Center",
-        text: "Das Bike Center am Platz verleiht E-Mountainbikes, City- und Kinderräder für deine Touren.",
-        image: { src: `${IMG}/activity-e57102ab70.webp`, alt: "Radfahren am Wasser bei Lienz" },
       },
       {
         title: "Ruhige Lage am Talboden",
