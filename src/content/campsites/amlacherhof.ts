@@ -40,7 +40,7 @@ const amlacherhof: CampsiteConfig = {
     {
       title: "Eigenes Freischwimmbad",
       text: "Im hauseigenen Freischwimmbad planschst du mit Bergpanorama — nur für unsere Hausgäste.",
-      image: { src: `${IMG}/activity-aad9438e42.webp`, alt: "Freischwimmbad am Dolomiten Camping Amlacher Hof" },
+      image: { src: `${IMG}/accommodation-721d0d9433.webp`, alt: "Luftaufnahme: Freischwimmbad am Dolomiten Camping Amlacher Hof aus der Vogelperspektive" },
     },
   ],
 
@@ -138,7 +138,7 @@ const amlacherhof: CampsiteConfig = {
     images: [
       { src: `${IMG}/gallery-da6ad0f9e2.webp`, alt: "Das historische Haupthaus des Amlacher Hofs mit Freischwimmbad" },
       { src: `${IMG}/accommodation-8303457228.webp`, alt: "Schlafzimmer mit Stockbett im Apartment" },
-      { src: `${IMG}/accommodation-721d0d9433.webp`, alt: "Freischwimmbad und Stellplätze von oben" },
+      { src: `${IMG}/activity-aad9438e42.webp`, alt: "Gäste im Freischwimmbad des Amlacher Hofs" },
       { src: `${IMG}/gallery-fd35c0ec81.webp`, alt: "Das historische Haupthaus des Amlacher Hofs in der Sommersonne" },
     ],
   },
